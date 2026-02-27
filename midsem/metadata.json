@@ -1,0 +1,5 @@
+{
+  "name": "Student Management System Plus",
+  "description": "A professional student record management system with CRUD, analytics, and CSV import/export capabilities.",
+  "requestFramePermissions": []
+}
